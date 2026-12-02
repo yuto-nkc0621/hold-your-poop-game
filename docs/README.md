@@ -119,3 +119,12 @@ VM running Debian Linux and Nginx.
 
 - [Concept Version](https://yuto-nkc0621.github.io/hold-your-poop-game/)
 - [Full Game](https://yuto-nkc0621.github.io/hold-your-poop-game/pages/full.html)
+
+- ## SSH Access Verification
+
+I successfully connected to my GCP VM from my local Windows
+computer using SSH key authentication through PowerShell.
+
+My public SSH key is configured through GCP VM metadata.
+
+- [SSH Verification Issue #5](https://github.com/yuto-nkc0621/hold-your-poop-game/issues/5)
