@@ -93,6 +93,26 @@ Future improvements for Hold Your Poop:
 - [Add Random Events](https://github.com/yuto-nkc0621/hold-your-poop-game/issues/3)
 - [Add Extreme Mode](https://github.com/yuto-nkc0621/hold-your-poop-game/issues/4)
 
+## ECHO Deployment
+
+### Application Links
+
+- [GitHub Repository](https://github.com/yuto-nkc0621/hold-your-poop-game)
+- [GitHub Pages](https://yuto-nkc0621.github.io/hold-your-poop-game/)
+- [GCP Deployment](http://136.111.218.21)
+- GCP External IP: 136.111.218.21
+
+### Deployment Summary
+
+The application will be deployed to a Google Cloud Compute Engine
+VM running Debian Linux and Nginx.
+
+### Linux Commands
+
+- `git clone`: Clones the GitHub repository onto the VM.
+- `sudo cp -a`: Copies application files to the Nginx document root.
+- `curl -I`: Tests the web server's HTTP response headers.
+
 [View Sprint 99](https://github.com/yuto-nkc0621/hold-your-poop-game/milestones)
 
 ### Play the Game
